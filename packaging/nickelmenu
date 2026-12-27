@@ -1,0 +1,1 @@
+menu_item :main :Mindle :cmd_spawn :/bin/sh /mnt/onboard/.adds/mindle/start.sh

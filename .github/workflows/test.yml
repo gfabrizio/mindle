@@ -1,0 +1,50 @@
+name: Tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  desktop:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install build tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential pkg-config libsdl2-dev clang llvm
+      - run: make test
+      - name: Measure core coverage
+        run: |
+          make coverage
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          totals = json.load(open('build/coverage/summary.json'))['data'][0]['totals']
+          for name in ('lines', 'branches'):
+              print(f"- Core {name} covered {totals[name]['percent']:.2f}%")
+          PY
+  readers:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install build tools
+        run: |
+          python3 -m venv "$RUNNER_TEMP/tools"
+          "$RUNNER_TEMP/tools/bin/pip" install uv
+          echo "$RUNNER_TEMP/tools/bin" >> "$GITHUB_PATH"
+      - run: ./scripts/setup-readers.sh
+      - run: make package
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mindle-readers
+          path: |
+            build/mindle-*.zip
+            build/mindle-*.zip.sha256
+          if-no-files-found: error
+          retention-days: 14

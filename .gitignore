@@ -1,0 +1,11 @@
+AGENTS.md
+.local/
+build/
+.DS_Store
+__pycache__/
+*.py[cod]
+*.profraw
+*.profdata
+*.o
+.env
+.venv/
