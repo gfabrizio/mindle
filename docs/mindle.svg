@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="300" viewBox="0 0 930 300">
+  <title>Mindle</title>
+  <desc>ASCII lettering with a medieval sword in place of the I.</desc>
+  <g font-family="monospace" font-size="30" font-weight="bold" style="white-space:pre" xml:space="preserve">
+    <text x="218" y="125" text-anchor="end" fill="#172840">    __  ___</text>
+    <text x="309" y="125" fill="#172840">    _   __  ____    __     ______</text>
+    <text x="218" y="155" text-anchor="end" fill="#172840">   /  |/  /</text>
+    <text x="309" y="155" fill="#172840">   / | / / / __ \  / /    / ____/</text>
+    <text x="218" y="185" text-anchor="end" fill="#172840">  / /|_/ / </text>
+    <text x="309" y="185" fill="#172840">  /  |/ / / / / / / /    / __/</text>
+    <text x="218" y="215" text-anchor="end" fill="#172840"> / /  / /  </text>
+    <text x="309" y="215" fill="#172840"> / /|  / / /_/ / / /___ / /___</text>
+    <text x="218" y="245" text-anchor="end" fill="#172840">/_/  /_/   </text>
+    <text x="309" y="245" fill="#172840">/_/ |_/ /_____/ /_____//_____/</text>
+    <text x="273" y="29" text-anchor="middle" fill="#a85509">(O)</text>
+    <text x="273" y="59" text-anchor="middle" fill="#a85509">]#[</text>
+    <text x="273" y="89" text-anchor="middle" fill="#a85509">]#[</text>
+    <text x="273" y="119" text-anchor="middle" fill="#a85509">\==&lt;@&gt;==/</text>
+    <text x="273" y="149" text-anchor="middle" fill="#172840">|:|</text>
+    <text x="273" y="179" text-anchor="middle" fill="#172840">|:|</text>
+    <text x="273" y="209" text-anchor="middle" fill="#172840">|:|</text>
+    <text x="273" y="239" text-anchor="middle" fill="#172840">\ /</text>
+    <text x="273" y="269" text-anchor="middle" fill="#172840">V</text>
+  </g>
+</svg>
