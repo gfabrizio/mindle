@@ -1,6 +1,6 @@
 CFLAGS = -std=c11 -O2 -Wall -Wextra -Ivendor
 COMMON = src/mindle.c src/client.c src/network.c src/protocol.c
-CORE = src/contact.h src/client.h assets/en.inc $(COMMON) src/mindle.h vendor/stb_truetype.h
+CORE = src/contact.h src/client.h assets/en.inc assets/logo.inc $(COMMON) src/mindle.h vendor/stb_truetype.h
 FB = .local/FBInk
 ARM = .local/tools/ziglang/zig cc -target arm-linux-musleabi -mcpu=cortex_a8 -static
 I2C = $(FB)/i2c-tools

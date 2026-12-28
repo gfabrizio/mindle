@@ -174,13 +174,27 @@ static void test_contacts(void) {
     tap(90, 50);
     assert(!*c.input);
 }
+// Check the M, sword and E independently in the otherwise empty logo area.
+static void check_logo(const unsigned char *pixels, int left, int width) {
+    const int positions[] = {8, 24, 94};
+    for (int i = 0; i < 3; i++) {
+        int x = left + width * positions[i] / 100;
+        int ink = 0;
+        for (int y = 150; y < 210; y++)
+            for (int j = x; j < x + 8; j++)
+                ink += pixels[y * 600 + j] == 0;
+        assert(ink > 10);
+    }
+}
 static void test_session(void) {
     init_client(&c);
     unsigned char pixels[600 * 800];
     draw_client(&c, pixels, 600, 800);
+    check_logo(pixels, 50, 500);
     press(&c, ENTER);
     assert(c.editing && !c.host[0] && !c.job);
     draw_client(&c, pixels, 600, 800);
+    check_logo(pixels, 100, 400);
     edit(&c, "not a valid address");
     press(&c, CONNECT);
     assert(c.editing && !c.job && contains("Enter a host"));

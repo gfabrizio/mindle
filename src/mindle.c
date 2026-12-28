@@ -1,5 +1,6 @@
 #include "../assets/en.inc"
 #include "client.h"
+#include "../assets/logo.inc"
 #include <math.h>
 #include <stdio.h>
 #include <stdlib.h>
@@ -96,12 +97,36 @@ static void cell(Layout *l, int row, int height, int col, int span, int total, c
     label(text, x + (w - len) / 2, y + h / 2 + size / 4, size, dark ? 255 : 0, true);
 }
 static int toolbar(const Client *c) { return c->keyboard ? 39 : c->shortcuts ? 74 : 84; }
+// Scale the whole grid together so individual cells never drift.
+static void draw_logo(int top, int bottom, int max_width) {
+    if (bottom <= top)
+        return;
+    int width = (bottom - top) * 439 / 104;
+    if (width > max_width)
+        width = max_width;
+    int height = width * 104 / 439;
+    int left = (W - width) / 2, start = (top + bottom - height) / 2;
+    for (int y = 0; y < height; y++) {
+        int v = y * 104 / height;
+        for (int x = 0; x < width; x++) {
+            int u = x * 439 / width;
+            if (u >= 76 && u < 140) {
+                if ((sword[v] >> (u - 76)) & 1)
+                    canvas[(start + y) * W + left + x] = 0;
+            } else if (v >= 29 && v < 92 && u >= 4 && u < 436 &&
+                       wordmark[(v - 29) / 9][(u - 4) / 8] == '#' &&
+                       (hash_cell[(v - 29) % 9] >> ((u - 4) % 8)) & 1) {
+                canvas[(start + y) * W + left + x] = 0;
+            }
+        }
+    }
+}
 static void home(Layout *l, const Client *c) {
     int w = l->w, h = l->h, m = w / 12;
     if (l->draw) {
         label(TEXT_CLIENT, m, h * 8 / 100, w / 28, 0, true);
         rect(m, h / 10, w - 2 * m, 2, 0);
-        label("Mindle", m, h * 29 / 100, w / 5, 0, true);
+        draw_logo(h * 12 / 100, h * 36 / 100, w - 2 * m);
         label(TEXT_CURRENT, m, h * 42 / 100, w / 28, 0, true);
         char address[144];
         if (c->host[0])
@@ -264,6 +289,10 @@ void draw_client(const Client *c, unsigned char *pixels, int w, int h) {
                 break;
         }
         line(chars, columns, (w - columns * cw) / 2, last - dy * shown++, cw);
+    }
+    if (c->editing) {
+        int bottom = last - (shown < 2 ? 2 : shown) * dy;
+        draw_logo(h * 11 / 100, bottom, w * 2 / 3);
     }
     rect(w / 50, h * (row + 15) / 100, w * 75 / 100, 2, 0);
     input_line(c, row, w / 42);
