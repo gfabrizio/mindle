@@ -1,25 +1,189 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="930" height="300" viewBox="0 0 930 300">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 878 208" width="878" height="208">
   <title>Mindle</title>
-  <desc>ASCII lettering with a medieval sword in place of the I.</desc>
-  <g font-family="monospace" font-size="30" font-weight="bold" style="white-space:pre" xml:space="preserve">
-    <text x="218" y="125" text-anchor="end" fill="#e6edf3">    __  ___</text>
-    <text x="309" y="125" fill="#e6edf3">    _   __  ____    __     ______</text>
-    <text x="218" y="155" text-anchor="end" fill="#e6edf3">   /  |/  /</text>
-    <text x="309" y="155" fill="#e6edf3">   / | / / / __ \  / /    / ____/</text>
-    <text x="218" y="185" text-anchor="end" fill="#e6edf3">  / /|_/ / </text>
-    <text x="309" y="185" fill="#e6edf3">  /  |/ / / / / / / /    / __/</text>
-    <text x="218" y="215" text-anchor="end" fill="#e6edf3"> / /  / /  </text>
-    <text x="309" y="215" fill="#e6edf3"> / /|  / / /_/ / / /___ / /___</text>
-    <text x="218" y="245" text-anchor="end" fill="#e6edf3">/_/  /_/   </text>
-    <text x="309" y="245" fill="#e6edf3">/_/ |_/ /_____/ /_____//_____/</text>
-    <text x="273" y="29" text-anchor="middle" fill="#ffc664">(O)</text>
-    <text x="273" y="59" text-anchor="middle" fill="#ffc664">]#[</text>
-    <text x="273" y="89" text-anchor="middle" fill="#ffc664">]#[</text>
-    <text x="273" y="119" text-anchor="middle" fill="#ffc664">\==&lt;@&gt;==/</text>
-    <text x="273" y="149" text-anchor="middle" fill="#e6edf3">|:|</text>
-    <text x="273" y="179" text-anchor="middle" fill="#e6edf3">|:|</text>
-    <text x="273" y="209" text-anchor="middle" fill="#e6edf3">|:|</text>
-    <text x="273" y="239" text-anchor="middle" fill="#e6edf3">\ /</text>
-    <text x="273" y="269" text-anchor="middle" fill="#e6edf3">V</text>
+  <desc>ASCII lettering with a medieval sword for the I.</desc>
+  <defs>
+    <!-- A fixed 16 by 18 cell for each #. -->
+    <path id="hash" d="M5 1h3L6 17H3zM11 1h3l-2 16H9zM1 5h15v3H1zM0 11h15v3H0z"/>
+  </defs>
+  <g fill="#e6edf3">
+    <g transform="translate(7 58)">
+      <use xlink:href="#hash" x="0"/>
+      <use xlink:href="#hash" x="16"/>
+      <use xlink:href="#hash" x="112"/>
+      <use xlink:href="#hash" x="128"/>
+      <use xlink:href="#hash" x="304"/>
+      <use xlink:href="#hash" x="320"/>
+      <use xlink:href="#hash" x="400"/>
+      <use xlink:href="#hash" x="416"/>
+      <use xlink:href="#hash" x="464"/>
+      <use xlink:href="#hash" x="480"/>
+      <use xlink:href="#hash" x="496"/>
+      <use xlink:href="#hash" x="512"/>
+      <use xlink:href="#hash" x="528"/>
+      <use xlink:href="#hash" x="544"/>
+      <use xlink:href="#hash" x="624"/>
+      <use xlink:href="#hash" x="640"/>
+      <use xlink:href="#hash" x="752"/>
+      <use xlink:href="#hash" x="768"/>
+      <use xlink:href="#hash" x="784"/>
+      <use xlink:href="#hash" x="800"/>
+      <use xlink:href="#hash" x="816"/>
+      <use xlink:href="#hash" x="832"/>
+      <use xlink:href="#hash" x="848"/>
+    </g>
+    <g transform="translate(7 76)">
+      <use xlink:href="#hash" x="0"/>
+      <use xlink:href="#hash" x="16"/>
+      <use xlink:href="#hash" x="32"/>
+      <use xlink:href="#hash" x="96"/>
+      <use xlink:href="#hash" x="112"/>
+      <use xlink:href="#hash" x="128"/>
+      <use xlink:href="#hash" x="304"/>
+      <use xlink:href="#hash" x="320"/>
+      <use xlink:href="#hash" x="336"/>
+      <use xlink:href="#hash" x="400"/>
+      <use xlink:href="#hash" x="416"/>
+      <use xlink:href="#hash" x="464"/>
+      <use xlink:href="#hash" x="480"/>
+      <use xlink:href="#hash" x="544"/>
+      <use xlink:href="#hash" x="560"/>
+      <use xlink:href="#hash" x="624"/>
+      <use xlink:href="#hash" x="640"/>
+      <use xlink:href="#hash" x="752"/>
+      <use xlink:href="#hash" x="768"/>
+    </g>
+    <g transform="translate(7 94)">
+      <use xlink:href="#hash" x="0"/>
+      <use xlink:href="#hash" x="16"/>
+      <use xlink:href="#hash" x="32"/>
+      <use xlink:href="#hash" x="48"/>
+      <use xlink:href="#hash" x="80"/>
+      <use xlink:href="#hash" x="96"/>
+      <use xlink:href="#hash" x="112"/>
+      <use xlink:href="#hash" x="128"/>
+      <use xlink:href="#hash" x="304"/>
+      <use xlink:href="#hash" x="320"/>
+      <use xlink:href="#hash" x="336"/>
+      <use xlink:href="#hash" x="352"/>
+      <use xlink:href="#hash" x="400"/>
+      <use xlink:href="#hash" x="416"/>
+      <use xlink:href="#hash" x="464"/>
+      <use xlink:href="#hash" x="480"/>
+      <use xlink:href="#hash" x="560"/>
+      <use xlink:href="#hash" x="576"/>
+      <use xlink:href="#hash" x="624"/>
+      <use xlink:href="#hash" x="640"/>
+      <use xlink:href="#hash" x="752"/>
+      <use xlink:href="#hash" x="768"/>
+    </g>
+    <g transform="translate(7 112)">
+      <use xlink:href="#hash" x="0"/>
+      <use xlink:href="#hash" x="16"/>
+      <use xlink:href="#hash" x="48"/>
+      <use xlink:href="#hash" x="64"/>
+      <use xlink:href="#hash" x="80"/>
+      <use xlink:href="#hash" x="112"/>
+      <use xlink:href="#hash" x="128"/>
+      <use xlink:href="#hash" x="304"/>
+      <use xlink:href="#hash" x="320"/>
+      <use xlink:href="#hash" x="352"/>
+      <use xlink:href="#hash" x="368"/>
+      <use xlink:href="#hash" x="400"/>
+      <use xlink:href="#hash" x="416"/>
+      <use xlink:href="#hash" x="464"/>
+      <use xlink:href="#hash" x="480"/>
+      <use xlink:href="#hash" x="560"/>
+      <use xlink:href="#hash" x="576"/>
+      <use xlink:href="#hash" x="624"/>
+      <use xlink:href="#hash" x="640"/>
+      <use xlink:href="#hash" x="752"/>
+      <use xlink:href="#hash" x="768"/>
+      <use xlink:href="#hash" x="784"/>
+      <use xlink:href="#hash" x="800"/>
+      <use xlink:href="#hash" x="816"/>
+      <use xlink:href="#hash" x="832"/>
+    </g>
+    <g transform="translate(7 130)">
+      <use xlink:href="#hash" x="0"/>
+      <use xlink:href="#hash" x="16"/>
+      <use xlink:href="#hash" x="64"/>
+      <use xlink:href="#hash" x="112"/>
+      <use xlink:href="#hash" x="128"/>
+      <use xlink:href="#hash" x="304"/>
+      <use xlink:href="#hash" x="320"/>
+      <use xlink:href="#hash" x="368"/>
+      <use xlink:href="#hash" x="384"/>
+      <use xlink:href="#hash" x="400"/>
+      <use xlink:href="#hash" x="416"/>
+      <use xlink:href="#hash" x="464"/>
+      <use xlink:href="#hash" x="480"/>
+      <use xlink:href="#hash" x="560"/>
+      <use xlink:href="#hash" x="576"/>
+      <use xlink:href="#hash" x="624"/>
+      <use xlink:href="#hash" x="640"/>
+      <use xlink:href="#hash" x="752"/>
+      <use xlink:href="#hash" x="768"/>
+    </g>
+    <g transform="translate(7 148)">
+      <use xlink:href="#hash" x="0"/>
+      <use xlink:href="#hash" x="16"/>
+      <use xlink:href="#hash" x="112"/>
+      <use xlink:href="#hash" x="128"/>
+      <use xlink:href="#hash" x="304"/>
+      <use xlink:href="#hash" x="320"/>
+      <use xlink:href="#hash" x="384"/>
+      <use xlink:href="#hash" x="400"/>
+      <use xlink:href="#hash" x="416"/>
+      <use xlink:href="#hash" x="464"/>
+      <use xlink:href="#hash" x="480"/>
+      <use xlink:href="#hash" x="544"/>
+      <use xlink:href="#hash" x="560"/>
+      <use xlink:href="#hash" x="624"/>
+      <use xlink:href="#hash" x="640"/>
+      <use xlink:href="#hash" x="752"/>
+      <use xlink:href="#hash" x="768"/>
+    </g>
+    <g transform="translate(7 166)">
+      <use xlink:href="#hash" x="0"/>
+      <use xlink:href="#hash" x="16"/>
+      <use xlink:href="#hash" x="112"/>
+      <use xlink:href="#hash" x="128"/>
+      <use xlink:href="#hash" x="304"/>
+      <use xlink:href="#hash" x="320"/>
+      <use xlink:href="#hash" x="400"/>
+      <use xlink:href="#hash" x="416"/>
+      <use xlink:href="#hash" x="464"/>
+      <use xlink:href="#hash" x="480"/>
+      <use xlink:href="#hash" x="496"/>
+      <use xlink:href="#hash" x="512"/>
+      <use xlink:href="#hash" x="528"/>
+      <use xlink:href="#hash" x="544"/>
+      <use xlink:href="#hash" x="624"/>
+      <use xlink:href="#hash" x="640"/>
+      <use xlink:href="#hash" x="656"/>
+      <use xlink:href="#hash" x="672"/>
+      <use xlink:href="#hash" x="688"/>
+      <use xlink:href="#hash" x="704"/>
+      <use xlink:href="#hash" x="752"/>
+      <use xlink:href="#hash" x="768"/>
+      <use xlink:href="#hash" x="784"/>
+      <use xlink:href="#hash" x="800"/>
+      <use xlink:href="#hash" x="816"/>
+      <use xlink:href="#hash" x="832"/>
+      <use xlink:href="#hash" x="848"/>
+    </g>
+  </g>
+  <g transform="translate(215 0)" fill="none" stroke-width="5" stroke-linejoin="round" stroke="#e6edf3">
+    <!-- |:| and a tapered point -->
+    <path d="M-12 64v110l12 24 12-24V64"/>
+    <path stroke-dasharray="7 6" d="M0 80v97"/>
+    <g stroke="#ffc664">
+      <circle cy="15" r="10"/>
+      <path d="M-7 25v29M7 25v29M-7 36l14-6M-7 47l14-6"/>
+      <!-- \==<O>==/ -->
+      <path d="M-56 48l8 18h29M-49 56h30M56 48l-8 18H19M49 56H19"/>
+      <path d="M-19 61L0 48l19 13L0 74z"/>
+      <circle cy="61" r="2"/>
+    </g>
   </g>
 </svg>
