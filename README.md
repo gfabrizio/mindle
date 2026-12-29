@@ -2,6 +2,7 @@
   <a href="https://github.com/gfabrizio/mindle/actions/workflows/test.yml"><img src="https://github.com/gfabrizio/mindle/actions/workflows/test.yml/badge.svg?branch=main" alt="Tests"></a>
   <a href="docs/guide.md#tests-and-coverage"><img src="docs/lines.svg" alt="Core line coverage"></a>
   <a href="docs/guide.md#tests-and-coverage"><img src="docs/branches.svg" alt="Core branch coverage"></a>
+  <a href="https://github.com/gfabrizio/mindle/releases"><img src="https://img.shields.io/github/downloads/gfabrizio/mindle/total" alt="Total GitHub release downloads"></a>
   <a href="https://buymeacoffee.com/gfabrizio"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?logo=buymeacoffee&amp;logoColor=black" alt="Buy Me a Coffee"></a>
 </p>
 
